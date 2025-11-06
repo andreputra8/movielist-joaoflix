@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* Hide scrollbar untuk seluruh elemen dengan class .scrollbar-hide */
+.scrollbar-hide {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* Internet Explorer 10+ */
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
